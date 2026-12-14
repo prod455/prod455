@@ -1,23 +1,9 @@
-# Paulo Rodrigues
+# Produtos Draftmoor
 
-Trabalho com lançamentos imobiliários em Goiânia e desenvolvo software em **TypeScript e Zig**. Boa parte dos meus projetos começa com uma tarefa que faço no dia a dia, como comparar plantas durante uma ligação ou preparar uma oferta em vários formatos.
+**[Taskford](https://taskford.draftmoor.online/)** — Converte conversas em PDF e organiza listas de preços por um valor fixo.
 
-[Portfólio e contato](https://prod455.pages.dev/) · [Código do site](https://github.com/prod455/portfolio)
+**[Draftmoor](https://draftmoor.online/)** — Transforma fotos e preços em encartes, posts e Stories com a marca da loja.
 
-## Projetos
+**[Bookham](https://bookham.draftmoor.online/)** — Permite agendar horários online e enviar a confirmação pelo WhatsApp.
 
-- **[Draftmoor](https://draftmoor.online/)** — encartes, anúncios e vídeos de ofertas para o comércio local.
-- **[Bookham](https://bookham.draftmoor.online/)** — agenda online com horários disponíveis, confirmação pelo WhatsApp e pagamento opcional.
-- **Taskford** — serviços digitais a preço fixo, como converter conversas em PDF e organizar listas de preços. O sistema valida o resultado antes de liberar o download.
-- **[Boardon](https://boardon.draftmoor.online/)** — placas com QR Code e NFC para acessar Pix, Wi-Fi e canais da loja.
-
-Também desenvolvo ferramentas para acompanhar conversas com proprietários e organizar a captação de imóveis em Goiânia.
-
-## Código aberto
-
-| Projeto | Para que serve |
-| --- | --- |
-| [br](https://github.com/prod455/br) | Validar e formatar dados brasileiros, como CPF, CNPJ, telefone e Pix, em TypeScript e Zig. |
-| [meta](https://github.com/prod455/meta) | Integrar login, webhooks e Graph API da Meta em Node.js e Workers. |
-| [entrar](https://github.com/prod455/entrar) | Implementar login com Google em Zig. |
-| [httpz](https://github.com/prod455/httpz) | Minha versão do servidor HTTP em Zig usado pelo Draftmoor. |
+**[Boardon](https://boardon.draftmoor.online/)** — Reúne Pix, Wi-Fi e redes sociais em uma placa com QR Code e NFC.
