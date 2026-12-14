@@ -8,7 +8,7 @@ Trabalho com lançamentos imobiliários em Goiânia e desenvolvo software em **T
 
 - **[Draftmoor](https://draftmoor.online/)** — encartes, anúncios e vídeos de ofertas para o comércio local.
 - **[Bookham](https://bookham.draftmoor.online/)** — agenda online com horários disponíveis, confirmação pelo WhatsApp e pagamento opcional.
-- **Taskford** — serviços digitais a preço fixo, como converter conversas em PDF e organizar listas de preços. Em testes, com pagamentos simulados.
+- **Taskford** — serviços digitais a preço fixo, como converter conversas em PDF e organizar listas de preços. O sistema valida o resultado antes de liberar o download.
 - **[Boardon](https://boardon.draftmoor.online/)** — placas com QR Code e NFC para acessar Pix, Wi-Fi e canais da loja.
 
 Também desenvolvo ferramentas para acompanhar conversas com proprietários e organizar a captação de imóveis em Goiânia.
