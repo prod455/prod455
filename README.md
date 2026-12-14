@@ -4,14 +4,14 @@ Trabalho com lançamentos imobiliários em Goiânia e desenvolvo software em **T
 
 [Portfólio e contato](https://prod455.pages.dev/) · [Código do site](https://github.com/prod455/portfolio)
 
-## Em que estou trabalhando
+## Projetos
 
-- **Futuro** — aplicativo offline que uso durante ligações. A partir das respostas do cliente, mostra até três imóveis compatíveis e o que ainda preciso confirmar.
-- **Captação imobiliária** — sistema em desenvolvimento para organizar anúncios de aluguel, conversas com proprietários e retornos em Goiânia.
-- **[Draftmoor](https://draftmoor.online/)** — a foto e o preço de um produto viram artes para o feed e os Stories. Estou ampliando esse fluxo para Reels.
-- **Bookham** — agenda online em desenvolvimento. O cliente escolhe um horário e envia a confirmação pelo WhatsApp. A cobrança no agendamento é opcional.
+- **[Draftmoor](https://draftmoor.online/)** — encartes, anúncios e vídeos de ofertas para o comércio local.
+- **[Bookham](https://bookham.draftmoor.online/)** — agenda online com horários disponíveis, confirmação pelo WhatsApp e pagamento opcional.
+- **Taskford** — serviços digitais a preço fixo, como converter conversas em PDF e organizar listas de preços. Em testes, com pagamentos simulados.
+- **[Boardon](https://boardon.draftmoor.online/)** — placas com QR Code e NFC para acessar Pix, Wi-Fi e canais da loja.
 
-Também desenvolvo o [Boardon](https://boardon.draftmoor.online/), uma placa com QR Code e NFC para acessar Pix, Wi-Fi e canais da loja.
+Também desenvolvo ferramentas para acompanhar conversas com proprietários e organizar a captação de imóveis em Goiânia.
 
 ## Código aberto
 
